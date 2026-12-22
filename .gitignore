@@ -1,8 +1,13 @@
-# Course material and member data never go into this repository
+# Course material, design files and member data never go into this repository
 *.xlsx
 *.xls
 *.xlsm
+*.ods
+*.numbers
 *.csv
+*.pdf
+*.dc.html
+design/
 exports/
 
 # Secrets
