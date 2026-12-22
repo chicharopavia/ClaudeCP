@@ -1,0 +1,26 @@
+# Course material and member data never go into this repository
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+exports/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output and dependencies
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Tool caches
+__pycache__/
+*.pyc
+.DS_Store
+supabase/.temp/
