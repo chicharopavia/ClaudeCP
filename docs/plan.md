@@ -6,8 +6,9 @@ Sized for a beginner working with an AI coding assistant.
 94 hours at 8 a week, 117 at 10. Work that is not coding (the paper test, the lawyer, writing the terms and
 the privacy notice, talking to pilot members, writing the briefing) adds roughly 20–30 hours. So plan
 **10–12 hours a week in total**. If you have 8, you are about 30 hours short: take the first two cuts from
-[the cut order](#what-gets-cut-first) today. If you have 5, the same work takes about twice as long and the
-beta moves to June 2027: write that date into this file. Do not keep these dates and work nights.
+[the cut order](#what-gets-cut-first) today. If you have 5, the same work takes 24 to 26 weeks and the beta
+moves to late June or early July 2027: write that date into this file. Do not keep these dates and work
+nights.
 
 Each week has one goal, what you will learn, and a "done when" you can check yourself by clicking through
 the real thing. If a week is not done by Sunday, do not carry it silently into the next one: open
@@ -15,7 +16,7 @@ the real thing. If a week is not done by Sunday, do not carry it silently into t
 
 ## Preparation
 
-**Tue 22 Dec – Sun 3 Jan · about 9 hours · no code.** Do it in this order; the first three have other
+**Tue 22 Dec – Sun 3 Jan · about 10 hours · no code.** Do it in this order; the first three have other
 people's calendars in them.
 
 - [ ] Answer the [open questions](#open-questions-only-you-can-answer). *(30 minutes)*

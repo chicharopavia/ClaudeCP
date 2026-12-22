@@ -15,7 +15,7 @@ It is education, not advice. It never tells anyone what to buy, sell or hold.
 
 | Date | What happens |
 |---|---|
-| Tue 22 Dec – Sun 3 Jan | Preparation: about 9 hours, no code ([plan](docs/plan.md#preparation)) |
+| Tue 22 Dec – Sun 3 Jan | Preparation: about 10 hours, no code ([plan](docs/plan.md#preparation)) |
 | Mon 4 Jan 2027 | Build week 1 starts |
 | Sun 10, 17, 24, 31 Jan | Paper test of the weekly review with 5–8 graduates, no app needed |
 | Sun 24 Jan | Tripwire 1: sign-in, one private form and the two-account test work on a real web address, or you switch to the fallback |
