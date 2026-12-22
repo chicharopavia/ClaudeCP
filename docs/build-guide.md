@@ -80,8 +80,10 @@ domain name; the database's paid plan starts in week 8.
      30 an hour; check the current number in the sign-in settings). Raise it in `prod` in week 8. If you
      do not, the invitations of Fri 26 Mar go out in two batches a day apart.
 6. **PostHog or a similar tool for error logging** (a list of the errors the app runs into on members'
-   phones), in week 8. Keep session recording off: you do not want recordings of people typing financial
-   amounts.
+   phones), in week 8. Switch on error tracking only. Keep session recording off (you do not want recordings
+   of people typing financial amounts), and keep automatic capture of page views and clicks off: rule 6 in
+   [CLAUDE.md](../CLAUDE.md) forbids any record of how often a member opens the app. Ask the assistant to
+   show you both settings, and check them yourself in the tool's own settings page.
 
 ## What it costs
 
@@ -170,7 +172,7 @@ them.
 | `doctrine_sections` | one section of the written Doctrine, with its version. Stored only after the member's separate agreement; the app works without it | doctrine tab |
 | `net_worth_entries` | one monthly line: date, total assets, total debts | dashboard tab |
 | `monthly_numbers` | the six dashboard numbers of one monthly review: four typed by the member, two carried over from the net worth log | dashboard tab |
-| `allocation_targets` | one asset class with its bucket and its target share | portfolio tab |
+| `allocation_targets` | one asset class with its bucket and its target share, and the setup or review it was typed in. The member's drift trigger, in points, is saved with each set of targets; it is not the wording of the linked drift rule, and an amendment never changes it | portfolio tab |
 | `holdings` | one position: account label, holding label, asset class, amount, the date it is true, inside or outside the allocation, and the setup or review it was typed in | holdings tab |
 | `briefing_issues`, `briefing_items` | a monthly issue and its headlines, five at most: asset class or field, headline, publisher, link, date, bias. An asset-class item is shown to every member, a field item only to members who chose that field. Nothing is picked, ordered or hidden using a member's holdings, targets or decisions | new |
 | `briefing_responses` | a member's answer to one headline | new |
@@ -295,7 +297,7 @@ looks like and to check it with your own hands.
 
 - Ask: "What did we build, what is not finished, and what should I test before next time?"
 - Ask it to commit and push the work, and read the summary of what changed.
-- Write three lines in `docs/log.md`: what works now, what confused you, what is next. This is the file
+- Write three lines in `docs/log.md`: what works now, what does not, what to test next. This is the file
   you will read when you come back after a week away.
 
 **Once a week**
@@ -321,7 +323,24 @@ looks like and to check it with your own hands.
 
 **Design:** most screens are drawn, for one phone-first layout. Three are drawn only for a desk (monthly
 review, Doctrine, first-run setup): build each as one column. Separate desktop layouts come after the
-beta. For a drawn screen, give the assistant the picture and say "build this, with these exact words". The
-plan lists the [screens that are not drawn yet](plan.md#screens-that-are-not-drawn-yet): for those you
-write the words yourself and check them against rule 3 in [CLAUDE.md](../CLAUDE.md). Do not redesign while
-building; put design ideas in `docs/ideas.md` for after the beta.
+beta. For a drawn screen, show the assistant the picture in the chat (never save a picture of the canvas in
+the repository) and say "build this, with these exact words". The plan lists the
+[screens that are not drawn yet](plan.md#screens-that-are-not-drawn-yet): for those you write the words
+yourself and check them against rule 3 in [CLAUDE.md](../CLAUDE.md). Do not redesign while building; put
+design ideas in `docs/ideas.md` for after the beta.
+
+**The course's own words** are the one exception to "these exact words", because rule 10 in
+[CLAUDE.md](../CLAUDE.md) keeps them out of the repository. They are the course's name and every sentence
+the canvas takes from the workbook: the line under each page title, the state-check question, the anchor
+questions, the protocol steps, the verdict lines, the quotations, the ground-rules paragraph and the
+footer line. None of them is typed into the code. Ask the assistant to leave a named gap for each one and
+to read the words from settings: a settings file on your computer that git is told to ignore, and the
+same names on the host's settings page. You type the words into both yourself. They are not secrets,
+since anyone who opens the app can read them; they are only kept out of the repository. The same goes for
+the name under the Home Screen icon and for any email text that carries the course's name. This starts in
+week 1 (the name on the sign-in screen) and matters most in weeks 3 to 5.
+
+Rule 10 is yours to change, not the assistant's. Once the repository is private and you have answered
+[open question 1](plan.md#open-questions-only-you-can-answer) (whose programme this is), you may decide
+that the app's code can hold these words after all. If you do, rewrite the rule yourself and note it in
+`docs/log.md`. Until then, the settings keep the rule and the build working together.

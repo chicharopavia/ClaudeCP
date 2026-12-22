@@ -37,7 +37,8 @@ calendar, and shows them whether they followed their own rules. It is education,
 9. **No AI features that read a member's portfolio, decisions, rule moments or doctrine.**
 10. **Never commit** the course workbook, spreadsheets, exports, design files, or any real member data.
     Never write the course's name, the owner's name, or sentences copied from the workbook into this
-    repository.
+    repository. The built app reads the course's name and the workbook's sentences from settings that
+    live outside the repository; in code, leave a named gap for each.
 11. **No owner view of a member.** No screen, script or saved query shows one member's entries. The owner
     sees counts only.
 12. **Work only in the `dev` project.** Never ask for, store or use any `prod` key or password, and never

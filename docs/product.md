@@ -45,9 +45,9 @@ streaks, points or badges, and no push notifications. The only reminders are abo
    9 followed · 0 not followed", "3 urgencies not acted on"). No money figures.
 2. **Decisions**: the Checkpoint and the decision log.
    - *At the impulse* (ten seconds): name the decision, answer the state check, and a 48-hour clock starts.
-   - *After the 48 hours*, inside the next weekly review: "It passed, I did not act on it", "I acted on it",
-     or "I am still deciding", which opens the five anchors. The first anchor ("have 48 hours passed?") is
-     answered by the clock, never by a button.
+   - *After the 48 hours*, inside the next weekly review: "It passed. I did not act on it.", "I acted on it",
+     or "I am still deciding", which opens the five anchors. The first anchor (whether the 48 hours have
+     ended) is answered by the clock, never by a button.
    - *After 90 days*: score the process from 1 to 5. There is no field for gain or loss, on purpose.
 3. **Rules**: the if-then rules with a count of how often each applied and was followed; amendments;
    guardrails; the Doctrine as a read-only document.
@@ -83,20 +83,23 @@ These are decisions, not suggestions. The drawn screens follow them, and so shou
 
 **Rules**
 - A rule moment is recorded with the date of the review in which it was answered.
-- "Followed" is the member's own mark, and it can be given before the THEN is finished ("cut it next
-  month"). That is a known honesty limit of the beta. The monthly review softens it by showing what the
-  member wrote last month next to this month's number.
+- "Followed" is the member's own mark, and it can be given before the THEN is finished (for example, a
+  THEN that takes until the following month). That is a known honesty limit of the beta. The monthly
+  review softens it by showing what the member wrote last month next to this month's number.
 - Three rules can be **linked to a calculation**: the drift rule, the savings-rate rule and the debt rule.
   In setup the member says which of their own rules each one is, or "none". The app works out "applies"
   only for a linked rule that is Active. Every other rule is answered from memory, and a rule about the
   market is answered only if the member already knows it happened; the app never asks them to look it up.
 - A rule changes only by amendment: its IF, its THEN, its status or its threshold. 48 hours, the old
   version kept, proposing again restarts the wait, and an amendment applies only to later moments.
-- Allocation targets and the drift trigger change only at the quarterly review.
+- Allocation targets and the drift trigger change only at the quarterly review. The trigger is a number
+  typed with the targets, not part of the linked drift rule: amending that rule changes its words, never
+  the number the app checks. If a member amends the rule's words to another number, the quoted rule and the
+  trigger differ until the next quarterly review, as they would in the workbook.
 
 **Money figures**
 - The weekly review, Home, Decisions and Rules show no money figures the app produced. A member's own
-  words may contain an amount; the forms say "Describe it in words. Amounts live in Portfolio."
+  words may contain an amount; the forms say "Amounts live in Portfolio."
 - Money appears in the monthly review and on the Portfolio screens, always with its date. The monthly
   review shows the log and the trend; it shows no "change since last month" figure.
 - "Portfolio funded" appears twice, each with its own date: worked out from the amounts typed at the
@@ -126,8 +129,9 @@ four results from the workbook's dashboard into the app (the other two of the si
 worth log). That is a deliberate cost: two minutes of typing a month buys you weeks of build time.
 
 There is no spreadsheet import in the beta. First-run setup is a guided copy-over ("bring your workbook"):
-the rules (and which three are linked to numbers), guardrails, loudest bias, Doctrine, allocation targets,
-holdings amounts with their date, and review dates. Setup copies what the member wrote. It proposes nothing.
+the rules (and which three are linked to numbers), guardrails, loudest bias, Doctrine, allocation targets
+and the drift trigger, holdings amounts with their date, and review dates. Setup copies what the member
+wrote. It proposes nothing.
 
 ## Where I would push back on the original idea
 
@@ -169,8 +173,10 @@ holdings amounts with their date, and review dates. Setup copies what the member
 The canvas is a private design file with 21 screens: 13 for the phone and 8 for the desktop, plus the two
 navigation bars they share. It is a drawing you can click through, not the app.
 
-- It shows one invented member on one evening, Sunday 27 December 2026. Every name, amount and headline is
-  sample data, and headlines carry a placeholder instead of a publisher.
+- It shows one invented member on one evening, Sunday 27 December 2026. Two screens show another moment and
+  say so in their titles: the Checkpoint at the impulse (Wed 23 Dec, 19:40) and the monthly review (as on
+  Sat 2 Jan 2027). Every name, amount and headline is sample data, and headlines carry a placeholder
+  instead of a publisher.
 - Answers that look already chosen are that sample member's. In the built app every question starts
   unanswered.
 - Each screen keeps its own sample state. What you tap on one screen does not carry over to the next.
@@ -179,6 +185,9 @@ navigation bars they share. It is a drawing you can click through, not the app.
   briefing issues, "Print or save as PDF". On the first-run screen, "Agree and continue" jumps to Home and
   skips setup steps 2 to 6. The missing screens are listed in
   [plan.md](plan.md#screens-that-are-not-drawn-yet).
+- On the monthly review the typed fields still look editable after "Close the month". In the built app a
+  closed month cannot be edited; an amount can only be corrected, with a reason.
 - Phone screens and desktop pages link to each other in a few places (for example, from the phone to the
   desktop Doctrine), because only one of the two was drawn.
-- The canvas may quote the course's own wording. This repository must not.
+- The canvas may quote the course's own wording. This repository must not: the Design notes at the end of
+  [build-guide.md](build-guide.md) say where the built app gets those words.

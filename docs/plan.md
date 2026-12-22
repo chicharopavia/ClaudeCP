@@ -64,36 +64,39 @@ needed either way.
 | Week | Goal | You will learn | Done when |
 |---|---|---|---|
 | **5** · 1–7 Feb | The Checkpoint: log an impulse and a 48-hour clock starts; when it has ended, step 3 of the weekly review asks what happened; the five anchors with "See the verdict"; the decision log | Storing a moment in time and letting the database, not the phone, decide whether it has ended | You log an impulse. With your phone's clock set two days ahead, the anchors stay closed. In the test project, where the wait is set to 2 minutes in one named place, the decision appears in step 3 once the wait ends. A Wait cannot be turned into Proceed on the same screen. The decision shows in the log |
-| **6** · 8–14 Feb | One weekly email on the member's chosen day, with an off switch in "Account and your data" | Scheduled jobs. Why the email goes out from your own domain | The email arrives in two different mail providers on the right day and says how to switch it off. Its link opens the app; a signed-out member is asked for a code and lands on the review. With the switch off, nothing is sent |
-| **7** · 15–21 Feb | Invitations and first-run setup: only invited addresses get in; setup steps 1–4 and 6 (ground rules and consent, rules, guardrails, Doctrine with its own agreement, rhythm); the terms and privacy pages; "Account and your data" with **export** and **delete** | Why consent is recorded with a date and a version. What deleting really means in a database | A new invited test member goes from the invitation email to a finished first weekly review without your help, using a short test workbook. An address you did not invite cannot get in. Export downloads a file. Delete removes every row and the sign-in record (check in the database) |
+| **6** · 8–14 Feb | One weekly email on the member's weekly day (set by hand for your test members until setup step 6 exists in week 7), with an off switch on a first, one-line version of "Account and your data" | Scheduled jobs. Why the email goes out from your own domain | The email arrives in two different mail providers on the right day and says how to switch it off, with your name and a way to reach you. Its link opens the app; a signed-out member is asked for a code and lands on the review. With the switch off, nothing is sent |
+| **7** · 15–21 Feb | Invitations and first-run setup: only invited addresses get in; setup steps 1–4 and 6 (ground rules and consent, rules, guardrails, Doctrine with its own agreement, rhythm); the weekly review's closing step quotes one Doctrine row for members who stored one; the terms and privacy pages; "Account and your data" with **export** and **delete** | Why consent is recorded with a date and a version. What deleting really means in a database | A new invited test member goes from the invitation email to a finished first weekly review without your help, using a short test workbook. An address you did not invite cannot get in. Export downloads a file. Delete removes every row and the sign-in record (check in the database) |
 | **8** · 22–28 Feb | The live project and hardening: create `prod` in its own organisation on the paid plan, apply the saved database changes with one command, practise a backup restore onto `prod` while it holds only test accounts, the security checker clean, the two-account script for **every** table, error logging, the limit on sign-in emails raised, installing to the Home Screen | How to restore a backup. How to read an error log. Why test and live are kept apart | The restore worked and the test accounts are still there. The two-account script passes against `prod`; its output is in `docs/log.md`. A friend installs the app on an iPhone and an Android phone and completes a review |
 
 **Tripwire 2, Sun 14 Feb.** By tonight: the 48-hour clock is decided by the database (the phone-clock test
-of week 5 passes) and one email from your own domain has reached two mail providers. If not, write a new
-beta date into this file or take cuts, today.
+of week 5 passes) and the scheduled weekly email, sent from your own domain, has reached two mail providers.
+If not, write a new beta date into this file or take cuts, today.
 
 **The lawyer's written review.** Write the terms, the privacy notice and the consent wording away from the
 keyboard in weeks 3–5. Send them on **Mon 15 Feb**; the answer is due **Fri 26 Feb**. No written answer, no
 pilot: the pilot moves, not the review.
 
 **Pilot gate, Mon 1 Mar.** Invite 5 members (ideally from the paper test) to the weekly loop only: Home,
-weekly review, Checkpoint, decision log, rules list. Go only if every box in
-[the never-cut list](#what-is-never-cut) is ticked. If not, the pilot moves a week; the beta date does not,
-and something from weeks 9–11 is cut instead.
+weekly review, Checkpoint, decision log, rules list. Go only if every box is ticked in
+[the never-cut list](#what-is-never-cut) and in the legal file's list of
+[what must exist before the pilot](legal-and-privacy.md#what-must-exist-before-the-pilot-1-march). Two boxes
+on that second list are writing, not code, and belong to week 8: the one-page incident plan, and the list
+of suppliers with their data-processing agreements accepted. If a box is open, the pilot moves a week; the
+beta date does not, and something from weeks 9–11 is cut instead.
 
 ## Build weeks 9–12: the money screens, the briefing, and the beta
 
 | Week | Goal | You will learn | Done when |
 |---|---|---|---|
 | **9** · 1–7 Mar | Monthly review: the net worth log (table and one line chart), the six numbers (two carried over from the log, four typed from the workbook), the rules the member linked to monthly numbers, closing the month. Fix what the pilot's first week showed | Simple charts. Reading what real users do instead of guessing | You complete a monthly review as a test member. You have talked to at least 2 pilot members |
-| **10** · 8–14 Mar | Portfolio: setup step 5 (allocation targets, and holdings as typed amounts with their date), drift, "Inside" / "Past the trigger", a correction with a written reason. The quarterly review is the same form, reopened on the member's own date | Calculations in the database; rounding; read-only states | The numbers match the workbook's portfolio tab for your own test data, to the decimal |
+| **10** · 8–14 Mar | Portfolio: setup step 5 (allocation targets, the drift trigger, and holdings as typed amounts with their date), drift, "Inside" / "Past the trigger", a correction with a written reason. Pilot members finished setup before step 5 existed: the Portfolio screen offers it to them until it is done. The quarterly review is the same form, reopened on the member's own date | Calculations in the database; rounding; read-only states | The numbers match the workbook's portfolio tab for your own test data, to the decimal |
 | **11** · 15–21 Mar | Rule amendments with the 48-hour wait; the Doctrine as a read-only page; the monthly briefing (you enter the five items in the database dashboard, members choose their fields on the Briefing page, an issue opens when the member closes the month) | Versioning: keeping the old row instead of overwriting it | A proposed amendment cannot take effect early, and proposing again restarts the wait. The briefing shows five items and ends |
 | **12** · 22–26 Mar | Fix pilot findings. Final checks. Write the invitation | Saying no to new ideas in the last week | Every box in the never-cut list is ticked again. **Invitations go out Fri 26 Mar**, to invited addresses only, in two batches if the limit on sign-in emails is still low |
 
 **The quarterly rhythm is not tested in this beta.** Holdings are typed for the first time in setup, with
-their date. A member who finished setup less than 30 days before their quarterly date is not asked again
-until the next one; for members whose date is the quarter-end, that is **Wed 30 Jun 2027**, after the beta's
-90-day review. Say so in that review.
+their date. A member who typed their holdings in setup less than 30 days before their quarterly date is not
+asked again until the next one; for members whose date is the quarter-end, that is **Wed 30 Jun 2027**,
+after the beta's 90-day review. Say so in that review.
 
 ## Already cut, on purpose
 
@@ -137,11 +140,15 @@ These are missing; each is plain, and each has a drawn relative to borrow from.
 |---|---|---|
 | Sign-in: email, then the six-digit code | week 1 | any drawn form field and primary button |
 | Add a rule | week 2 | the IF and THEN fields of the amendment screen |
+| Weekly review step 4 with nothing to score | week 4 | the drawn step 4 without the decision and the score buttons, with the line "Nothing to score yet" |
 | The weekly email | week 6 | three lines of plain text, no layout |
-| Setup steps 2–4 and 6, the terms and privacy pages, "Account and your data" (export, delete, email switch, consent date) | week 7 | the first-run screen and the rules list |
+| "Account and your data": the email switch first, then export, delete and the consent date | weeks 6–7 | plain rows with one button each, like the rules list |
+| Setup steps 2–4 and 6, the terms and privacy pages | week 7 | the first-run screen and the rules list |
 | Invitation and welcome emails | weeks 7–8 | plain text |
+| The help screen for installing to the Home Screen | week 8 | plain text, the same steps as the welcome email |
 | The monthly review on a phone | week 9 | the desktop drawing, as one column |
 | Setup step 5 and the quarterly form | week 10 | the Portfolio rows, as fields |
+| Choosing briefing fields on the Briefing page (you write the list of fields first) | week 11 | the "Fields you chose" block of the desktop Briefing, as tick boxes |
 | The Doctrine on a phone | week 11 | the desktop drawing, as one column |
 
 Ask the assistant for the plain version first and compare it with the drawn screens. Do not draw new

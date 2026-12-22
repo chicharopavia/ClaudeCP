@@ -20,7 +20,7 @@ It is education, not advice. It never tells anyone what to buy, sell or hold.
 | Sun 10, 17, 24, 31 Jan | Paper test of the weekly review with 5–8 graduates, no app needed |
 | Sun 24 Jan | Tripwire 1: sign-in, one private form and the two-account test work on a real web address, or you switch to the fallback |
 | Fri 5 Feb | Decision: do people actually do the weekly review? Go, change, or stop |
-| Sun 14 Feb | Tripwire 2: the 48-hour clock is decided by the database, and email from your own domain arrives |
+| Sun 14 Feb | Tripwire 2: the 48-hour clock is decided by the database, and the scheduled weekly email arrives from your own domain |
 | Fri 26 Feb | The lawyer's written answer on the terms, the privacy notice and the consent wording is due |
 | **Mon 1 Mar** | **Pilot: 5 members use the weekly loop** |
 | **Fri 26 Mar** | **Beta invitations: 10–30 members, invited addresses only** |
