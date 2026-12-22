@@ -129,7 +129,8 @@ When a week slips, cut in this order. Each cut has a cheaper stand-in so members
 
 ## Screens that are not drawn yet
 
-The canvas shows 23 screens. These are missing; each is plain, and each has a drawn relative to borrow from.
+The canvas shows 21 screens (13 for the phone, 8 for the desktop) and the two navigation bars they share.
+These are missing; each is plain, and each has a drawn relative to borrow from.
 
 | Screen | Built in | Borrow from |
 |---|---|---|

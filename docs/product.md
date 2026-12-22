@@ -166,7 +166,8 @@ holdings amounts with their date, and review dates. Setup copies what the member
 
 ## How to read the design canvas
 
-The canvas is a private design file with 23 screens. It is a drawing you can click through, not the app.
+The canvas is a private design file with 21 screens: 13 for the phone and 8 for the desktop, plus the two
+navigation bars they share. It is a drawing you can click through, not the app.
 
 - It shows one invented member on one evening, Sunday 27 December 2026. Every name, amount and headline is
   sample data, and headlines carry a placeholder instead of a publisher.
